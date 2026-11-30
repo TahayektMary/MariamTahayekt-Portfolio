@@ -42,6 +42,9 @@ $categories = [
             ['Atelier 2 — MongoDB', 'Document PDF / Atelier',
              'Rapport de l\'atelier consacré aux requêtes avancées MongoDB : filtres, agrégations et manipulation des données.',
              'fa-solid fa-leaf', ['MongoDB', 'NoSQL', 'Agrégation'], 'rapport_atelier2_mongodb.pdf'],
+            ['Atelier 3 — MongoDB', 'Document PDF / Atelier',
+             'Rapport de l\'atelier consacré à la manipulation des tableaux MongoDB : recherche, mise à jour, suppression et upsert.',
+             'fa-solid fa-leaf', ['MongoDB', 'NoSQL', 'Tableaux'], 'rapport_atelier3_mongodb.pdf'],
         ],
     ],
     [
