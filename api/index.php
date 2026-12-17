@@ -10,16 +10,16 @@ $categories = [
              'Exercices pratiques sur la conception de bases de données et les requêtes SQL.',
              'fa-solid fa-file-pdf', ['SQL', 'Conception'], 'TD2-SQL.pdf'],
             ['Atelier 1 — Gestion de données', 'Document PDF / Atelier',
-             'Rapport de l\'atelier consacré à la gestion de données : conception de la base et requêtes SQL.',
+             'Rapport de l’atelier consacré à la gestion de données : conception de la base et requêtes SQL.',
              'fa-solid fa-database', ['SQL', 'Base de données', 'Rapport'], 'Rapport_Atelier_SQL.pdf'],
             ['Atelier 2 — Procédures & Fonctions MySQL', 'Document PDF / Atelier',
-             'Rapport sur la création et l\'utilisation des procédures stockées et des fonctions en MySQL.',
+             'Rapport sur la création et l’utilisation des procédures stockées et des fonctions en MySQL.',
              'fa-solid fa-gears', ['MySQL', 'Procédures', 'Fonctions'], 'Rapport_Atelier2_Procedures_Fonctions_MySQL.pdf'],
             ['Atelier 3 — TechLearn', 'Document PDF / Atelier',
-             'Rapport de l\'atelier TechLearn : conception et réalisation de la base de données de la plateforme.',
+             'Rapport de l’atelier TechLearn : conception et réalisation de la base de données de la plateforme.',
              'fa-solid fa-graduation-cap', ['SQL', 'TechLearn', 'Rapport'], 'Rapport_Atelier3_TechLearn.pdf'],
             ['Atelier 4 — Cours MySQL', 'Document PDF / Atelier',
-             'Rapport de l\'atelier consacré aux cours et aux manipulations pratiques de MySQL.',
+             'Rapport de l’atelier consacré aux cours et aux manipulations pratiques de MySQL.',
              'fa-solid fa-database', ['MySQL', 'SQL', 'Cours'], 'Rapport_Atelier4_Cours_MySQL.pdf'],
             ['Atelier 5 — Dossiers Fonciers', 'Document PDF / Atelier',
              'Rapport complet sur la gestion des dossiers fonciers et les opérations réalisées dans la base de données.',
@@ -28,7 +28,7 @@ $categories = [
              'Rapport pratique sur la création, la gestion et le test des déclencheurs (triggers) en MySQL.',
              'fa-solid fa-gears', ['MySQL', 'Triggers', 'SQL'], 'Rapport_Atelier6_Triggers_MySQL.pdf'],
             ['Examen de fin de formation — Gestion des données (SQL)', 'Document PDF / Examen corrigé',
-             'Correction de l\'examen de fin de formation : conception de la base, requêtes SQL et justification des solutions.',
+             'Correction de l’examen de fin de formation : conception de la base, requêtes SQL et justification des solutions.',
              'fa-solid fa-file-circle-check', ['SQL', 'Examen', 'Correction'], 'Corriger Examen de fin de formation — Gestion des données (SQL).pdf'],
         ],
     ],
@@ -37,14 +37,24 @@ $categories = [
         'desc' => 'Bases de données orientées documents avec MongoDB',
         'items' => [
             ['Atelier 1 — MongoDB', 'Document PDF / Atelier',
-             'Rapport de l\'atelier d\'initiation à MongoDB : collections, documents et opérations CRUD.',
+             'Rapport de l’atelier d’initiation à MongoDB : collections, documents et opérations CRUD.',
              'fa-solid fa-leaf', ['MongoDB', 'NoSQL', 'CRUD'], 'rapport_atelier1_mongodb (1).pdf'],
             ['Atelier 2 — MongoDB', 'Document PDF / Atelier',
-             'Rapport de l\'atelier consacré aux requêtes avancées MongoDB : filtres, agrégations et manipulation des données.',
+             'Rapport de l’atelier consacré aux requêtes avancées MongoDB : filtres, agrégations et manipulation des données.',
              'fa-solid fa-leaf', ['MongoDB', 'NoSQL', 'Agrégation'], 'rapport_atelier2_mongodb.pdf'],
             ['Atelier 3 — MongoDB', 'Document PDF / Atelier',
-             'Rapport de l\'atelier consacré à la manipulation des tableaux MongoDB : recherche, mise à jour, suppression et upsert.',
+             'Rapport de l’atelier consacré à la manipulation des tableaux MongoDB : recherche, mise à jour, suppression et upsert.',
              'fa-solid fa-leaf', ['MongoDB', 'NoSQL', 'Tableaux'], 'Rapport_Atelier3_MongoDB_TAHAYEKT_MARIAM.pdf'],
+
+            ['Atelier 4 — MongoDB', 'Document PDF / Atelier',
+             'Travaux pratiques consacrés à MongoDB.',
+             'fa-solid fa-leaf', ['MongoDB', 'NoSQL'], 'Atelier4_MongoDB_TAHAYEKT_MARIAM.pdf'],
+            ['Atelier 5 — MongoDB', 'Document PDF / Atelier',
+             'Travaux pratiques consacrés à MongoDB.',
+             'fa-solid fa-leaf', ['MongoDB', 'NoSQL'], 'Atelier5_MongoDB_TAHAYEKT_MARIAM.pdf'],
+            ['Atelier 7 — EFF NoSQL', 'Document PDF / Atelier',
+             'Évaluation de fin de formation portant sur les bases de données NoSQL.',
+             'fa-solid fa-leaf', ['NoSQL', 'MongoDB', 'Évaluation'], 'Atelier7_EFF_NoSQL_TAHAYEKT_MARIAM.pdf'],
         ],
     ],
     [
@@ -64,7 +74,7 @@ $categories = [
         'desc' => 'Gestion de versions et travail collaboratif',
         'items' => [
             ['Atelier-3 — Les bases de Git', 'Document PDF / Atelier',
-             'Création d\'un dépôt, staging, commits, historique et gestion de plusieurs fichiers avec Git.',
+             'Création d’un dépôt, staging, commits, historique et gestion de plusieurs fichiers avec Git.',
              'fa-brands fa-git-alt', ['Git', 'Versionning', 'Commits'], 'Atelier3-Git-Correction.pdf'],
         ],
     ],
@@ -73,10 +83,10 @@ $categories = [
         'desc' => 'Maquettes, interfaces et expérience utilisateur',
         'items' => [
             ['TP(3) FIGMA', 'Travail Pratique / Figma',
-             'Conception d\'une interface utilisateur moderne avec Figma : maquettes, mise en page et expérience utilisateur.',
+             'Conception d’une interface utilisateur moderne avec Figma : maquettes, mise en page et expérience utilisateur.',
              'fa-brands fa-figma', ['Figma', 'UI/UX', 'Maquettage'], 'TP3-FIGMA.pdf'],
             ['Maquette QuickAnnonces — UI/UX Design', 'Document PDF / Maquette',
-             'Maquettes de l\'application QuickAnnonces : conception des interfaces, parcours utilisateur et expérience utilisateur.',
+             'Maquettes de l’application QuickAnnonces : conception des interfaces, parcours utilisateur et expérience utilisateur.',
              'fa-solid fa-pen-ruler', ['UI/UX', 'Maquettage', 'QuickAnnonces'], 'maquette-QuickAnnonces — UI_UX Design.pdf'],
         ],
     ],
@@ -85,8 +95,11 @@ $categories = [
         'desc' => 'Programmation, logique avancée et développement logiciel',
         'items' => [
             ['Atelier 7 — Programmation avancée', 'Document PDF / Atelier',
-             'Rapport de l\'atelier consacré aux notions et aux exercices de programmation avancée.',
+             'Rapport de l’atelier consacré aux notions et aux exercices de programmation avancée.',
              'fa-solid fa-laptop-code', ['Programmation', 'Développement', 'Atelier'], 'Rapport_Atelier7_Programmation_Avancee.pdf'],
+            ['Atelier 6 — BackOffice', 'Document PDF / Atelier',
+             'Travaux pratiques consacrés à la réalisation et à la gestion d’un espace BackOffice.',
+             'fa-solid fa-laptop-code', ['BackOffice', 'Développement', 'Atelier'], 'Atelier6_BackOffice_TAHAYEKT_MARIAM.pdf'],
         ],
     ],
     [
@@ -94,7 +107,7 @@ $categories = [
         'desc' => 'Ateliers de conception et de réalisation présentés en classe',
         'items' => [
             ['Atelier-6 — Gestion des Stagiaires', 'Document PDF / Atelier',
-             'Présentation de l\'atelier consacré à la gestion des stagiaires : conception et réalisation.',
+             'Présentation de l’atelier consacré à la gestion des stagiaires : conception et réalisation.',
              'fa-solid fa-users', ['Gestion des stagiaires', 'Présentation'], 'Gestion-Stagiaires-Presentation.pdf'],
         ],
     ],
@@ -120,25 +133,30 @@ $miniProjects = [
      'Conception et modélisation UML complète pour une application web de gestion immobilière.',
      ['UML', 'Conception Web', 'Analyse'], 'Tahayekt_Mariam_Atelier%20UML_immobili%C3%A8re.pdf'],
     ['Mini-Projet Application Web', 'Application Web', 'fa-code', 'fa-laptop-code',
-     'Rapport technique et cahier des charges d\'une application web dynamique.',
+     'Rapport technique et cahier des charges d’une application web dynamique.',
      ['PHP', 'MySQL', 'Documentation'], null],
     ['Atelier-1 — Gestion de projet (source)', 'Atelier / Gestion de projet', 'fa-file-code', 'fa-diagram-project',
-     'Version PHP de l\'atelier consacré à la gestion de projet, à la planification et aux exercices.',
+     'Version PHP de l’atelier consacré à la gestion de projet, à la planification et aux exercices.',
      ['Gestion de projet', 'Planification', 'PERT'], 'Atelier-1%20%E2%80%94%20Gestion%20de%20projet.php'],
 ];
 
-function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
+function e($s) {
+    return htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8');
+}
 
 function tags(array $t) {
-    return '<div class="tech-tags">' . implode('', array_map(fn($x) => '<span class="tag">' . e($x) . '</span>', $t)) . '</div>';
+    return '<div class="tech-tags">' .
+        implode('', array_map(fn($x) => '<span class="tag">' . e($x) . '</span>', $t)) .
+        '</div>';
 }
 
 function docButtons($file) {
-    $url = '/doc/' . $file;
-    $name = urldecode($file);
+    $url = '/doc/' . str_replace('%2F', '/', rawurlencode($file));
+    $name = $file;
+
     return '<div class="td-actions">'
-        . '<a href="' . $url . '" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><i class="fa-solid fa-folder-open"></i> Ouvrir</a>'
-        . '<a href="' . $url . '" download="' . e($name) . '" class="btn btn-secondary btn-sm"><i class="fa-solid fa-download"></i> Télécharger</a>'
+        . '<a href="' . e($url) . '" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><i class="fa-solid fa-folder-open"></i> Ouvrir</a>'
+        . '<a href="' . e($url) . '" download="' . e($name) . '" class="btn btn-secondary btn-sm"><i class="fa-solid fa-download"></i> Télécharger</a>'
         . '</div>';
 }
 
@@ -165,7 +183,7 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
             --radius-lg: 16px; --radius-md: 12px; --radius-sm: 8px;
             --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
             --shadow-md: 0 10px 25px -5px rgba(0,0,0,0.05);
-            --shadow-lg: 0 20px 30px -10px rgba(99, 102, 241, 0.15);
+            --shadow-lg: 0 20px 30px -10px rgba(99,102,241,0.15);
             --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
@@ -177,22 +195,15 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
         .section-title { text-align: center; margin-bottom: 3.5rem; }
         .section-title h2 { font-size: 2.25rem; font-weight: 800; color: var(--primary); letter-spacing: -0.025em; }
         .section-title p { color: var(--text-muted); margin-top: 0.5rem; font-size: 1.05rem; }
-
-        .badge { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.25rem 0.75rem; border-radius: 9999px;
-                 font-size: 0.85rem; font-weight: 600; background: var(--accent-soft); color: var(--accent); margin-bottom: 1rem; }
-
-        .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.85rem 1.75rem; border-radius: var(--radius-md);
-               font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: var(--transition); cursor: pointer; border: none; }
+        .badge { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.85rem; font-weight: 600; background: var(--accent-soft); color: var(--accent); margin-bottom: 1rem; }
+        .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.85rem 1.75rem; border-radius: var(--radius-md); font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: var(--transition); cursor: pointer; border: none; }
         .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 4px 14px rgba(99,102,241,0.35); }
         .btn-primary:hover { background: var(--accent-hover); transform: translateY(-2px); }
         .btn-secondary { background: #fff; color: var(--text-main); border: 1px solid var(--border); }
         .btn-secondary:hover { background: #f1f5f9; transform: translateY(-2px); }
         .btn-sm { padding: 0.5rem 1rem; font-size: 0.85rem; border-radius: var(--radius-sm); }
         .btn-disabled { opacity: .6; pointer-events: none; }
-
-        /* Navigation */
-        .navbar { position: fixed; top: 0; left: 0; width: 100%; background: rgba(255,255,255,0.85);
-                  backdrop-filter: blur(12px); z-index: 1000; border-bottom: 1px solid rgba(226,232,240,0.8); }
+        .navbar { position: fixed; top: 0; left: 0; width: 100%; background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); z-index: 1000; border-bottom: 1px solid rgba(226,232,240,0.8); }
         .nav-container { display: flex; justify-content: space-between; align-items: center; height: 80px; }
         .logo { font-weight: 800; font-size: 1.4rem; color: var(--primary); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; }
         .logo span { color: var(--accent); }
@@ -200,51 +211,36 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
         .nav-links a { text-decoration: none; color: var(--text-muted); font-weight: 500; font-size: 0.95rem; }
         .nav-links a:hover { color: var(--accent); }
         .mobile-toggle { display: none; background: none; border: none; font-size: 1.5rem; color: var(--primary); cursor: pointer; }
-
-        /* Hero */
-        .hero { padding-top: 10rem; padding-bottom: 6rem;
-                background: radial-gradient(circle at 90% 10%, rgba(99,102,241,0.08) 0%, transparent 40%); }
+        .hero { padding-top: 10rem; padding-bottom: 6rem; background: radial-gradient(circle at 90% 10%, rgba(99,102,241,0.08) 0%, transparent 40%); }
         .hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 4rem; align-items: center; }
         .hero-content h1 { font-size: 3.5rem; font-weight: 800; line-height: 1.15; color: var(--primary); margin-bottom: 1rem; }
         .hero-subtitle { font-size: 1.35rem; color: var(--accent); font-weight: 600; margin-bottom: 1.25rem; }
         .hero-description { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2rem; max-width: 540px; }
         .hero-buttons { display: flex; gap: 1rem; margin-bottom: 2.5rem; flex-wrap: wrap; }
         .social-links { display: flex; gap: 1rem; }
-        .social-btn { width: 42px; height: 42px; border-radius: 50%; background: #fff; border: 1px solid var(--border);
-                      display: flex; align-items: center; justify-content: center; color: var(--text-main); text-decoration: none; }
+        .social-btn { width: 42px; height: 42px; border-radius: 50%; background: #fff; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; color: var(--text-main); text-decoration: none; }
         .social-btn:hover { background: var(--accent); color: #fff; }
         .hero-image-wrapper { display: flex; justify-content: center; }
-        .hero-image-card { width: 320px; height: 380px; border-radius: var(--radius-lg); overflow: hidden;
-                           box-shadow: var(--shadow-lg); border: 4px solid #fff; }
+        .hero-image-card { width: 320px; height: 380px; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); border: 4px solid #fff; }
         .hero-image-card img { width: 100%; height: 100%; object-fit: cover; }
-
-        /* About */
         .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
         .about-text p { color: var(--text-muted); margin-bottom: 1.25rem; font-size: 1.05rem; }
         .stats-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1.5rem; }
         .stat-card { background: #fff; padding: 1.75rem; border-radius: var(--radius-md); border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
         .stat-number { font-size: 2rem; font-weight: 800; color: var(--accent); }
         .stat-label { font-size: 0.95rem; color: var(--text-muted); font-weight: 500; }
-
-        /* Skills */
         .skills-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(240px,1fr)); gap: 1.5rem; }
-        .skill-card { background: #fff; padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--border);
-                      display: flex; align-items: center; gap: 1.25rem; transition: var(--transition); }
+        .skill-card { background: #fff; padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--border); display: flex; align-items: center; gap: 1.25rem; transition: var(--transition); }
         .skill-card:hover { border-color: var(--accent); transform: translateY(-3px); }
-        .skill-icon { width: 50px; height: 50px; border-radius: var(--radius-sm); background: var(--accent-soft); color: var(--accent);
-                      display: flex; align-items: center; justify-content: center; font-size: 1.5rem; flex-shrink: 0; }
+        .skill-icon { width: 50px; height: 50px; border-radius: var(--radius-sm); background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; flex-shrink: 0; }
         .skill-info h3 { font-size: 1.05rem; font-weight: 700; }
         .skill-info p { font-size: .85rem; color: var(--text-muted); }
-
-        /* Cards (projets, mini-projets, TD) */
         .projects-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(340px,1fr)); gap: 2rem; }
         .td-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(320px,1fr)); gap: 2rem; }
-        .project-card, .td-card { background: #fff; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border);
-                                  box-shadow: var(--shadow-sm); transition: var(--transition); display: flex; flex-direction: column; }
+        .project-card, .td-card { background: #fff; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow-sm); transition: var(--transition); display: flex; flex-direction: column; }
         .project-card:hover, .td-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); border-color: rgba(99,102,241,0.4); }
         .project-img { width: 100%; height: 200px; object-fit: cover; background: #e2e8f0; }
-        .card-banner { display: flex; align-items: center; justify-content: center; color: var(--accent);
-                       background: linear-gradient(135deg,#0a0f1d,#1e293b); }
+        .card-banner { display: flex; align-items: center; justify-content: center; color: var(--accent); background: linear-gradient(135deg,#0a0f1d,#1e293b); }
         .card-banner i { font-size: 3.5rem; }
         .project-content, .td-body { padding: 1.75rem; display: flex; flex-direction: column; flex-grow: 1; }
         .td-body { padding: 1.5rem; }
@@ -256,12 +252,8 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
         .tag { background: #f1f5f9; color: var(--text-muted); padding: 0.25rem 0.65rem; border-radius: 6px; font-size: 0.75rem; font-weight: 600; }
         .td-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
         .project-content .badge { align-self: flex-start; }
-
-        /* Catégories TD */
         .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-bottom: 3rem; }
-        .filter-btn { display: inline-flex; align-items: center; gap: .5rem; padding: .6rem 1.2rem; border-radius: 9999px;
-                      border: 1px solid var(--border); background: #fff; color: var(--text-muted); font-weight: 600;
-                      font-size: .9rem; cursor: pointer; transition: var(--transition); }
+        .filter-btn { display: inline-flex; align-items: center; gap: .5rem; padding: .6rem 1.2rem; border-radius: 9999px; border: 1px solid var(--border); background: #fff; color: var(--text-muted); font-weight: 600; font-size: .9rem; cursor: pointer; transition: var(--transition); }
         .filter-btn:hover { border-color: var(--accent); color: var(--accent); }
         .filter-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 4px 14px rgba(99,102,241,.35); }
         .filter-count { background: rgba(0,0,0,.08); border-radius: 9999px; padding: 0 .5rem; font-size: .75rem; }
@@ -269,12 +261,9 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
         .cat-block { margin-bottom: 3.5rem; }
         .cat-block.hidden { display: none; }
         .cat-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 2px solid var(--border); }
-        .cat-icon { width: 48px; height: 48px; border-radius: var(--radius-md); background: var(--accent-soft); color: var(--accent);
-                    display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0; }
+        .cat-icon { width: 48px; height: 48px; border-radius: var(--radius-md); background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0; }
         .cat-head h3 { font-size: 1.5rem; font-weight: 800; color: var(--primary); }
         .cat-head p { color: var(--text-muted); font-size: .95rem; }
-
-        /* Timeline */
         .timeline { position: relative; max-width: 800px; margin: 0 auto; }
         .timeline::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; background: var(--border); transform: translateX(-50%); }
         .timeline-item { position: relative; margin-bottom: 2.5rem; width: 50%; padding-right: 2.5rem; }
@@ -285,14 +274,10 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
         .timeline-date { font-size: 0.85rem; font-weight: 700; color: var(--accent); }
         .timeline-title { font-size: 1.1rem; font-weight: 700; }
         .timeline-subtitle { font-size: 0.9rem; color: var(--text-muted); }
-
-        /* Contact */
-        .contact-card-wrapper { background: #fff; border-radius: var(--radius-lg); border: 1px solid var(--border);
-                                box-shadow: var(--shadow-md); padding: 3rem; display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; }
+        .contact-card-wrapper { background: #fff; border-radius: var(--radius-lg); border: 1px solid var(--border); box-shadow: var(--shadow-md); padding: 3rem; display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; }
         .contact-info-list { display: flex; flex-direction: column; gap: 1.5rem; margin-top: 2rem; }
         .contact-info-item { display: flex; align-items: center; gap: 1rem; }
-        .contact-icon { width: 44px; height: 44px; border-radius: 50%; background: var(--accent-soft); color: var(--accent);
-                        display: flex; align-items: center; justify-content: center; }
+        .contact-icon { width: 44px; height: 44px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; }
         .contact-label { font-size: .8rem; color: var(--text-muted); }
         .contact-value { font-weight: 600; }
         .form-group { margin-bottom: 1.25rem; }
@@ -300,10 +285,7 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
         .form-control { width: 100%; padding: 0.8rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border); outline: none; font-size: 0.95rem; }
         .form-control:focus { border-color: var(--accent); }
         textarea.form-control { resize: vertical; min-height: 120px; }
-
         footer { background: var(--bg-dark); color: var(--text-light); padding: 3rem 0; text-align: center; }
-
-        /* Responsive */
         @media (max-width: 992px) {
             .hero-grid, .about-grid, .contact-card-wrapper { grid-template-columns: 1fr; }
             .hero { text-align: center; }
@@ -314,8 +296,7 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
             .timeline-dot, .timeline-item:nth-child(even) .timeline-dot { left: 12px; }
         }
         @media (max-width: 768px) {
-            .nav-links { position: absolute; top: 80px; left: 0; width: 100%; background: #fff; flex-direction: column;
-                         padding: 2rem; gap: 1.5rem; display: none; }
+            .nav-links { position: absolute; top: 80px; left: 0; width: 100%; background: #fff; flex-direction: column; padding: 2rem; gap: 1.5rem; display: none; }
             .nav-links.active { display: flex; }
             .mobile-toggle { display: block; }
             .section { padding: 4rem 0; }
@@ -324,16 +305,12 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
         }
     </style>
 </head>
-
 <body>
 
-<!-- ================= NAVIGATION ================= -->
 <nav class="navbar">
     <div class="container nav-container">
         <a href="#" class="logo"><i class="fa-solid fa-code"></i> Mariam<span>.dev</span></a>
-
         <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
-
         <ul class="nav-links" id="navLinks">
             <li><a href="#about">À propos</a></li>
             <li><a href="#skills">Compétences</a></li>
@@ -346,7 +323,6 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
     </div>
 </nav>
 
-<!-- ================= HERO ================= -->
 <section class="hero">
     <div class="container hero-grid">
         <div class="hero-content">
@@ -354,24 +330,21 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
             <h1>Mariam Tahayekt</h1>
             <div class="hero-subtitle">Étudiante en Développement Digital</div>
             <p class="hero-description">
-                Passionnée par le développement web moderne, la création d'interfaces intuitives
+                Passionnée par le développement web moderne, la création d’interfaces intuitives
                 et la résolution de problèmes complexes à travers un code propre et efficace.
             </p>
-
             <div class="hero-buttons">
                 <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-briefcase"></i> Voir mes projets</a>
                 <a href="/doc/TAHAYEKT MARIAM CV .pdf" target="_blank" class="btn btn-secondary">
                     <i class="fa-solid fa-download"></i> Télécharger mon CV
                 </a>
             </div>
-
             <div class="social-links">
-                <a href="https://github.com" target="_blank" class="social-btn"><i class="fa-brands fa-github"></i></a>
-                <a href="https://linkedin.com" target="_blank" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="mailto:contact@mariamtahayekt.dev" class="social-btn"><i class="fa-regular fa-envelope"></i></a>
+                <a href="https://github.com/mariamtahayekt" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/mariamtahayekt" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:contact@mariamtahayekt.dev" class="social-btn" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
             </div>
         </div>
-
         <div class="hero-image-wrapper">
             <div class="hero-image-card">
                 <img src="/image/mariam-image-pro.png" alt="Mariam Tahayekt"
@@ -381,20 +354,17 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
     </div>
 </section>
 
-<!-- ================= À PROPOS ================= -->
 <section id="about" class="section">
     <div class="container">
         <div class="section-title">
             <h2>À Propos de moi</h2>
             <p>Découvrez mon profil, mon parcours et ma passion pour le web</p>
         </div>
-
         <div class="about-grid">
             <div class="about-text">
                 <p>Actuellement étudiante en <strong>Développement Digital</strong>, je me spécialise dans le développement d'applications web modernes et réactives.</p>
                 <p>Curieuse et rigoureuse, j'accorde une grande importance à la qualité du code, à l'architecture logicielle et aux meilleures pratiques du secteur.</p>
             </div>
-
             <div class="stats-grid">
                 <div class="stat-card"><div class="stat-number">05+</div><div class="stat-label">Projets Réalisés</div></div>
                 <div class="stat-card"><div class="stat-number">08+</div><div class="stat-label">Technologies Maîtrisées</div></div>
@@ -405,14 +375,12 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
     </div>
 </section>
 
-<!-- ================= COMPÉTENCES ================= -->
 <section id="skills" class="section section-alt">
     <div class="container">
         <div class="section-title">
             <h2>Compétences Techniques</h2>
             <p>Les technologies et outils que j'utilise au quotidien</p>
         </div>
-
         <div class="skills-grid">
             <?php
             $skills = [
@@ -427,129 +395,122 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
                 ['fa-solid fa-mobile-screen', 'Responsive Design', 'Mobile First & Adaptive'],
             ];
             foreach ($skills as $s): ?>
-            <div class="skill-card">
-                <div class="skill-icon"><i class="<?= e($s[0]) ?>"></i></div>
-                <div class="skill-info"><h3><?= e($s[1]) ?></h3><p><?= e($s[2]) ?></p></div>
-            </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="<?= e($s[0]) ?>"></i></div>
+                    <div class="skill-info"><h3><?= e($s[1]) ?></h3><p><?= e($s[2]) ?></p></div>
+                </div>
             <?php endforeach; ?>
         </div>
     </div>
 </section>
 
-<!-- ================= PROJETS ================= -->
 <section id="projects" class="section">
     <div class="container">
         <div class="section-title">
             <h2>Projets Réalisés</h2>
             <p>Une sélection de mes travaux récents</p>
         </div>
-
         <div class="projects-grid">
             <?php foreach ($projects as $p): ?>
-            <div class="project-card">
-                <img src="<?= e($p[3]) ?>" alt="<?= e($p[0]) ?>" class="project-img">
-                <div class="project-content">
-                    <h3 class="project-title"><?= e($p[0]) ?></h3>
-                    <p class="project-desc"><?= e($p[1]) ?></p>
-                    <?= tags($p[2]) ?>
-                    <div class="td-actions">
-                        <a href="<?= e($p[4]) ?>" target="_blank" class="btn btn-secondary btn-sm">
-                            <i class="fa-brands fa-github"></i> Voir sur GitHub
-                        </a>
+                <div class="project-card">
+                    <img src="<?= e($p[3]) ?>" alt="<?= e($p[0]) ?>" class="project-img">
+                    <div class="project-content">
+                        <h3 class="project-title"><?= e($p[0]) ?></h3>
+                        <p class="project-desc"><?= e($p[1]) ?></p>
+                        <?= tags($p[2]) ?>
+                        <div class="td-actions">
+                            <a href="<?= e($p[4]) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                                <i class="fa-brands fa-github"></i> Voir sur GitHub
+                            </a>
+                        </div>
                     </div>
                 </div>
-            </div>
             <?php endforeach; ?>
         </div>
     </div>
 </section>
 
-<!-- ================= MINI PROJETS ================= -->
 <section id="mini-projets" class="section section-alt">
     <div class="container">
         <div class="section-title">
             <h2>Mini-projets & Documentations</h2>
             <p>Documents techniques, analyses UML et rapports</p>
         </div>
-
         <div class="projects-grid">
             <?php foreach ($miniProjects as $m): ?>
-            <div class="project-card">
-                <div class="card-banner" style="height:160px;"><i class="fa-solid <?= e($m[3]) ?>"></i></div>
-                <div class="project-content">
-                    <span class="badge"><i class="fa-solid <?= e($m[2]) ?>"></i> <?= e($m[1]) ?></span>
-                    <h3 class="project-title"><?= e($m[0]) ?></h3>
-                    <p class="project-desc"><?= e($m[4]) ?></p>
-                    <?= tags($m[5]) ?>
-                    <?php if ($m[6]): echo docButtons($m[6]); else: ?>
-                    <div class="td-actions">
-                        <span class="btn btn-secondary btn-sm btn-disabled"><i class="fa-solid fa-clock"></i> En cours de rédaction</span>
+                <div class="project-card">
+                    <div class="card-banner" style="height:160px;"><i class="fa-solid <?= e($m[3]) ?>"></i></div>
+                    <div class="project-content">
+                        <span class="badge"><i class="fa-solid <?= e($m[2]) ?>"></i> <?= e($m[1]) ?></span>
+                        <h3 class="project-title"><?= e($m[0]) ?></h3>
+                        <p class="project-desc"><?= e($m[4]) ?></p>
+                        <?= tags($m[5]) ?>
+                        <?php if ($m[6]): ?>
+                            <?= docButtons($m[6]) ?>
+                        <?php else: ?>
+                            <div class="td-actions">
+                                <span class="btn btn-secondary btn-sm btn-disabled"><i class="fa-solid fa-clock"></i> En cours de rédaction</span>
+                            </div>
+                        <?php endif; ?>
                     </div>
-                    <?php endif; ?>
                 </div>
-            </div>
             <?php endforeach; ?>
         </div>
     </div>
 </section>
 
-<!-- ================= TD & TP — PAR CATÉGORIE ================= -->
 <section id="td" class="section">
     <div class="container">
         <div class="section-title">
             <h2>Mes TD & Travaux Pratiques</h2>
             <p>Consultez et téléchargez mes travaux académiques, classés par domaine</p>
         </div>
-
         <div class="filters" id="filters">
             <button class="filter-btn active" data-filter="all">
                 <i class="fa-solid fa-layer-group"></i> Tous <span class="filter-count"><?= $totalDocs ?></span>
             </button>
             <?php foreach ($categories as $c): ?>
-            <button class="filter-btn" data-filter="<?= e($c['id']) ?>">
-                <i class="fa-solid <?= e($c['icon']) ?>"></i> <?= e($c['name']) ?>
-                <span class="filter-count"><?= count($c['items']) ?></span>
-            </button>
+                <button class="filter-btn" data-filter="<?= e($c['id']) ?>">
+                    <i class="fa-solid <?= e($c['icon']) ?>"></i> <?= e($c['name']) ?>
+                    <span class="filter-count"><?= count($c['items']) ?></span>
+                </button>
             <?php endforeach; ?>
         </div>
 
         <?php foreach ($categories as $c): ?>
-        <div class="cat-block" data-cat="<?= e($c['id']) ?>">
-            <div class="cat-head">
-                <div class="cat-icon"><i class="fa-solid <?= e($c['icon']) ?>"></i></div>
-                <div>
-                    <h3><?= e($c['name']) ?></h3>
-                    <p><?= e($c['desc']) ?></p>
-                </div>
-            </div>
-
-            <div class="td-grid">
-                <?php foreach ($c['items'] as $it): ?>
-                <div class="td-card">
-                    <div class="card-banner" style="height:150px;"><i class="<?= e($it[3]) ?>"></i></div>
-                    <div class="td-body">
-                        <div class="td-type"><?= e($it[1]) ?></div>
-                        <h4 class="td-title"><?= e($it[0]) ?></h4>
-                        <p class="td-desc"><?= e($it[2]) ?></p>
-                        <?= tags($it[4]) ?>
-                        <?= docButtons($it[5]) ?>
+            <div class="cat-block" data-cat="<?= e($c['id']) ?>">
+                <div class="cat-head">
+                    <div class="cat-icon"><i class="fa-solid <?= e($c['icon']) ?>"></i></div>
+                    <div>
+                        <h3><?= e($c['name']) ?></h3>
+                        <p><?= e($c['desc']) ?></p>
                     </div>
                 </div>
-                <?php endforeach; ?>
+                <div class="td-grid">
+                    <?php foreach ($c['items'] as $it): ?>
+                        <div class="td-card">
+                            <div class="card-banner" style="height:150px;"><i class="<?= e($it[3]) ?>"></i></div>
+                            <div class="td-body">
+                                <div class="td-type"><?= e($it[1]) ?></div>
+                                <h4 class="td-title"><?= e($it[0]) ?></h4>
+                                <p class="td-desc"><?= e($it[2]) ?></p>
+                                <?= tags($it[4]) ?>
+                                <?= docButtons($it[5]) ?>
+                            </div>
+                        </div>
+                    <?php endforeach; ?>
+                </div>
             </div>
-        </div>
         <?php endforeach; ?>
     </div>
 </section>
 
-<!-- ================= PARCOURS ================= -->
 <section id="timeline" class="section section-alt">
     <div class="container">
         <div class="section-title">
             <h2>Parcours & Formation</h2>
             <p>Mon cheminement académique et mes étapes d'apprentissage</p>
         </div>
-
         <div class="timeline">
             <div class="timeline-item">
                 <div class="timeline-dot"></div>
@@ -559,7 +520,6 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
                     <p class="timeline-subtitle">Spécialisation Développement Web & Mobile</p>
                 </div>
             </div>
-
             <div class="timeline-item">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
@@ -568,7 +528,6 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
                     <p class="timeline-subtitle">Centre Digital Solicode — Tanger</p>
                 </div>
             </div>
-
             <div class="timeline-item">
                 <div class="timeline-dot"></div>
                 <div class="timeline-content">
@@ -581,21 +540,18 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
     </div>
 </section>
 
-<!-- ================= CONTACT ================= -->
 <section id="contact" class="section">
     <div class="container">
         <div class="section-title">
             <h2>Me Contacter</h2>
             <p>Un projet, une question ou une opportunité ? N'hésitez pas à me laisser un message.</p>
         </div>
-
         <div class="contact-card-wrapper">
             <div>
                 <h3 style="font-size:1.5rem;font-weight:700;">Restons en contact</h3>
                 <p style="color:var(--text-muted);margin-top:.5rem;">
                     Je suis disponible pour toute opportunité de stage ou de collaboration académique.
                 </p>
-
                 <div class="contact-info-list">
                     <div class="contact-info-item">
                         <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
@@ -611,7 +567,6 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
                     </div>
                 </div>
             </div>
-
             <form onsubmit="event.preventDefault(); alert('Message envoyé avec succès!');">
                 <div class="form-group">
                     <label class="form-label">Nom complet</label>
@@ -633,16 +588,13 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
     </div>
 </section>
 
-<!-- ================= FOOTER ================= -->
 <footer>
     <div class="container">
         <p>© 2026 Mariam Tahayekt — Tous droits réservés.</p>
     </div>
 </footer>
 
-<!-- ================= JAVASCRIPT ================= -->
 <script>
-// Menu mobile
 const mobileMenuBtn = document.getElementById('mobileMenuBtn');
 const navLinks = document.getElementById('navLinks');
 
@@ -664,16 +616,15 @@ document.querySelectorAll('.nav-links a').forEach(link => {
     });
 });
 
-// Filtre des catégories TD & TP
 const filterButtons = document.querySelectorAll('.filter-btn');
 const catBlocks = document.querySelectorAll('.cat-block');
 
 filterButtons.forEach(btn => {
     btn.addEventListener('click', () => {
-        const f = btn.dataset.filter;
-        filterButtons.forEach(b => b.classList.toggle('active', b === btn));
+        const filter = btn.dataset.filter;
+        filterButtons.forEach(button => button.classList.toggle('active', button === btn));
         catBlocks.forEach(block => {
-            block.classList.toggle('hidden', f !== 'all' && block.dataset.cat !== f);
+            block.classList.toggle('hidden', filter !== 'all' && block.dataset.cat !== filter);
         });
     });
 });
