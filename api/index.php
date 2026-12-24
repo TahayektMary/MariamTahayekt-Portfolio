@@ -79,6 +79,21 @@ $categories = [
         ],
     ],
     [
+        'id' => 'javascript', 'name' => 'JavaScript', 'icon' => 'fa-scroll',
+        'desc' => 'Ateliers JavaScript hébergés sur Vercel',
+        'items' => [
+            ['Atelier 1 — JavaScript', 'Application Web / Atelier',
+             'Atelier pratique JavaScript, hébergé sur Vercel.',
+             'fa-brands fa-js', ['JavaScript', 'Vercel'], 'https://atelier-1-js.vercel.app/', 'https://github.com/TahayektMary/atelier-1-js'],
+            ['Atelier 2 — JavaScript', 'Application Web / Atelier',
+             'Atelier pratique JavaScript, hébergé sur Vercel.',
+             'fa-brands fa-js', ['JavaScript', 'Vercel'], 'https://atelier-2-js.vercel.app/', 'https://github.com/TahayektMary/atelier-2-js'],
+            ['Atelier 3 — JavaScript', 'Application Web / Atelier',
+             'Atelier pratique JavaScript, hébergé sur Vercel.',
+             'fa-brands fa-js', ['JavaScript', 'Vercel'], 'https://atelier-3-js.vercel.app/', 'https://github.com/TahayektMary/atelier-3-js'],
+        ],
+    ],
+    [
         'id' => 'react', 'name' => 'React', 'icon' => 'fa-atom',
         'desc' => 'Ateliers React publiés avec GitLab Pages',
         'items' => [
@@ -167,7 +182,7 @@ function docButtons($file, $repo = null) {
     if (strpos($file, 'https://') === 0) {
         return '<div class="td-actions">'
             . '<a href="' . e($file) . '" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><i class="fa-solid fa-arrow-up-right-from-square"></i> Voir le projet</a>'
-            . ($repo ? '<a href="' . e($repo) . '" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><i class="fa-brands fa-gitlab"></i> Code GitLab</a>' : '')
+            . ($repo ? '<a href="' . e($repo) . '" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><i class="fa-brands fa-' . (strpos($repo, 'github.com') !== false ? 'github"></i> Code GitHub' : 'gitlab"></i> Code GitLab') . '</a>' : '')
             . '</div>';
     }
 
