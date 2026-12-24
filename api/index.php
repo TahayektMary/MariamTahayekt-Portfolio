@@ -79,6 +79,18 @@ $categories = [
         ],
     ],
     [
+        'id' => 'react', 'name' => 'React', 'icon' => 'fa-atom',
+        'desc' => 'Ateliers React publiés avec GitLab Pages',
+        'items' => [
+            ['Atelier 1 — React', 'Application Web / Atelier',
+             'Premier atelier pratique React, publié en ligne.',
+             'fa-brands fa-react', ['React', 'JavaScript'], 'https://reactapp-672a8a.gitlab.io/', 'https://gitlab.com/mariam-tahayekt/reactapp'],
+            ['Atelier 2 — React', 'Application Web / Atelier',
+             'Deuxième atelier pratique React, publié en ligne.',
+             'fa-brands fa-react', ['React', 'JavaScript'], 'https://atelier2-06e2b0.gitlab.io/', 'https://gitlab.com/mariam-tahayekt/atelier2'],
+        ],
+    ],
+    [
         'id' => 'design', 'name' => 'Design UI/UX', 'icon' => 'fa-pen-ruler',
         'desc' => 'Maquettes, interfaces et expérience utilisateur',
         'items' => [
@@ -150,7 +162,15 @@ function tags(array $t) {
         '</div>';
 }
 
-function docButtons($file) {
+function docButtons($file, $repo = null) {
+    // Lien externe (site en ligne) : un seul bouton, sans téléchargement
+    if (strpos($file, 'https://') === 0) {
+        return '<div class="td-actions">'
+            . '<a href="' . e($file) . '" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><i class="fa-solid fa-arrow-up-right-from-square"></i> Voir le projet</a>'
+            . ($repo ? '<a href="' . e($repo) . '" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><i class="fa-brands fa-gitlab"></i> Code GitLab</a>' : '')
+            . '</div>';
+    }
+
     $url = '/doc/' . str_replace('%2F', '/', rawurlencode($file));
     $name = $file;
 
@@ -495,7 +515,7 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
                                 <h4 class="td-title"><?= e($it[0]) ?></h4>
                                 <p class="td-desc"><?= e($it[2]) ?></p>
                                 <?= tags($it[4]) ?>
-                                <?= docButtons($it[5]) ?>
+                                <?= docButtons($it[5], $it[6] ?? null) ?>
                             </div>
                         </div>
                     <?php endforeach; ?>
