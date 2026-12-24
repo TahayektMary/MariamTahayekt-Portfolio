@@ -144,7 +144,7 @@ $projects = [
     ['QuickAnnonces', 'Plateforme web dynamique de publication et de recherche de petites annonces en ligne.',
      ['PHP', 'MySQL', 'JavaScript', 'CSS3'],
      'https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=600&q=80',
-     'https://github.com/mariamtahayekt/QuickAnnonces'],
+     'https://github.com/mariamtahayekt/QuickAnnonces', 'https://quick-annonces-3.vercel.app/'],
     ['Portfolio Personnel', 'Site vitrine professionnel moderne, performant et responsive.',
      ['HTML5', 'CSS3', 'PHP', 'Vercel'],
      '/image/mariam-image-pro.png',
@@ -454,6 +454,11 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
                         <p class="project-desc"><?= e($p[1]) ?></p>
                         <?= tags($p[2]) ?>
                         <div class="td-actions">
+                            <?php if (!empty($p[5])): ?>
+                                <a href="<?= e($p[5]) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Voir le projet
+                                </a>
+                            <?php endif; ?>
                             <a href="<?= e($p[4]) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
                                 <i class="fa-brands fa-github"></i> Voir sur GitHub
                             </a>
