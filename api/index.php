@@ -103,6 +103,12 @@ $categories = [
             ['Atelier 2 — React', 'Application Web / Atelier',
              'Deuxième atelier pratique React, publié en ligne.',
              'fa-brands fa-react', ['React', 'JavaScript'], 'https://atelier2-06e2b0.gitlab.io/', 'https://gitlab.com/mariam-tahayekt/atelier2'],
+            ['Atelier 3 — React', 'Application Web / Atelier',
+             'Troisième atelier pratique React, publié en ligne.',
+             'fa-brands fa-react', ['React', 'JavaScript'], 'https://atelier3-d46a2a.gitlab.io/', 'https://gitlab.com/mariam-tahayekt/atelier3'],
+            ['Atelier 4 — React', 'Application Web / Atelier',
+             'Préférences utilisateur : radio buttons, liste de villes dynamique, checkboxes avec useRef et récapitulatif.',
+             'fa-brands fa-react', ['React', 'useState', 'useRef'], 'https://atelier4-fd74e8.gitlab.io/', 'https://gitlab.com/mariam-tahayekt/atelier4'],
         ],
     ],
     [
@@ -206,7 +212,7 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
@@ -338,9 +344,65 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
             .hero-content h1 { font-size: 2.5rem; }
             .projects-grid, .td-grid { grid-template-columns: 1fr; }
         }
-    </style>
+    
+/* ===== Nouveau style ===== */
+:root{--bg-light:#faf7ff;--bg-dark:#170b2e;--text-main:#1b0f33;--primary:#1b0f33;--text-muted:#685d80;--accent:#7c3aed;--accent-hover:#6423d1;--accent-soft:#f0e7ff;--border:#e9defa;--pink:#ff5ca8;--peach:#ffb38a;--grad:linear-gradient(110deg,#7c3aed,#d6409f,#ff7a70);--radius-lg:26px;--shadow-lg:0 30px 60px -20px rgba(124,58,237,.45)}
+h1,h2,h3,h4,.logo,.stat-number{font-family:'Syne',sans-serif}
+.section-alt{background:#f3ecff}
+.section-title h2{font-size:clamp(2rem,5vw,3rem)}
+.section-title h2::after{content:'';display:block;width:70px;height:6px;margin:.6rem auto 0;border-radius:9px;background:var(--grad);transition:width .8s .2s}
+.section-title.rv:not(.in) h2::after{width:0}
+.btn{border-radius:99px}
+.btn-primary,.btn-primary:hover,.filter-btn.active{background:var(--grad);background-size:180% 100%;border-color:transparent}
+.btn-primary:hover{background-position:100% 0}
+#progress{position:fixed;top:0;left:0;height:4px;width:100%;background:var(--grad);transform-origin:0 0;transform:scaleX(0);z-index:2000}
+.navbar{background:rgba(250,247,255,.8)}
+.nav-links a.on{color:var(--accent);font-weight:700}
+.hero{position:relative;overflow:hidden;min-height:100vh;display:flex;align-items:center;background:var(--bg-dark);color:#fff}
+.hero::before,.hero::after{content:'';position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(90px);opacity:.55;background:#7c3aed;top:-120px;left:-120px;animation:drift 12s ease-in-out infinite alternate}
+.hero::after{background:var(--pink);top:auto;left:auto;right:-140px;bottom:-180px;animation-delay:-6s}
+.hero .container{position:relative;z-index:1;width:100%}
+.hero-content h1{color:#fff;font-size:clamp(2.6rem,6.5vw,4.8rem);line-height:1.05}
+.hero-subtitle{color:var(--peach);min-height:2.2em}
+.hero-subtitle::after{content:'|';margin-left:3px;animation:blink 1s steps(1) infinite}
+.hero-description{color:#cfc3e8}
+.hero .badge{background:#ffffff17;color:#ffd5e8}
+.hero .badge i{animation:blink 1.6s infinite}
+.hero-content>*{animation:up .8s both}
+.hero-content>:nth-child(2){animation-delay:.1s}.hero-content>:nth-child(3){animation-delay:.2s}.hero-content>:nth-child(4){animation-delay:.3s}.hero-content>:nth-child(5){animation-delay:.4s}.hero-content>:nth-child(6){animation-delay:.5s}
+.hero-image-wrapper{animation:float 6s ease-in-out infinite}
+.hero-image-card{width:min(340px,80vw);height:420px;border:6px solid #ffffff26;border-radius:50% 50% 30px 30%/40% 40% 30px 30px;box-shadow:var(--shadow-lg)}
+.marquee{overflow:hidden;background:var(--grad);color:#fff;padding:1rem 0;white-space:nowrap;font:700 1.3rem 'Syne',sans-serif}
+.marquee div{display:inline-block;animation:scroll 22s linear infinite}
+.marquee span{margin:0 1.5rem}
+.stat-card{border-radius:var(--radius-lg)}
+.stat-card:nth-child(1),.stat-card:nth-child(4){background:var(--bg-dark);color:#fff}
+.stat-card:nth-child(1) .stat-label,.stat-card:nth-child(4) .stat-label{color:#cfc3e8}
+.stat-number{color:#c2409f;font-size:2.6rem}
+.skill-card,.filter-btn{border-radius:99px}
+.skill-icon{border-radius:50%;transition:.4s}
+.skill-card:hover .skill-icon{background:var(--grad);color:#fff;transform:rotate(360deg)}
+.project-card,.td-card{position:relative}
+.project-card:hover,.td-card:hover{box-shadow:var(--shadow-lg);transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-8px)}
+.card-banner{background:var(--grad);color:#fff;position:relative;overflow:hidden}
+.card-banner::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#ffffff55 50%,transparent 65%);transform:translateX(-100%);transition:transform .8s}
+.td-card:hover .card-banner::after,.project-card:hover .card-banner::after{transform:translateX(100%)}
+.card-banner i{transition:transform .4s}
+.td-card:hover .card-banner i,.project-card:hover .card-banner i{transform:scale(1.2) rotate(-8deg)}
+.timeline::before{background:var(--grad)}
+footer{color:#cfc3e8}
+.rv{opacity:0}
+.rv.in{animation:up .7s both}
+@keyframes up{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:none}}
+@keyframes drift{to{transform:translate(120px,80px) scale(1.2)}}
+@keyframes float{50%{transform:translateY(-18px)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes scroll{to{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1}}
+</style>
 </head>
 <body>
+<div id="progress"></div>
 
 <nav class="navbar">
     <div class="container nav-container">
@@ -388,6 +450,8 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
         </div>
     </div>
 </section>
+
+<div class="marquee" aria-hidden="true"><div><span>React</span>✦<span>JavaScript</span>✦<span>PHP</span>✦<span>MySQL</span>✦<span>MongoDB</span>✦<span>UI/UX Design</span>✦<span>Git</span>✦<span>React</span>✦<span>JavaScript</span>✦<span>PHP</span>✦<span>MySQL</span>✦<span>MongoDB</span>✦<span>UI/UX Design</span>✦<span>Git</span>✦</div><div><span>React</span>✦<span>JavaScript</span>✦<span>PHP</span>✦<span>MySQL</span>✦<span>MongoDB</span>✦<span>UI/UX Design</span>✦<span>Git</span>✦<span>React</span>✦<span>JavaScript</span>✦<span>PHP</span>✦<span>MySQL</span>✦<span>MongoDB</span>✦<span>UI/UX Design</span>✦<span>Git</span>✦</div></div>
 
 <section id="about" class="section">
     <div class="container">
@@ -670,5 +734,69 @@ filterButtons.forEach(btn => {
 });
 </script>
 
+<script>
+(() => {
+  const all = s => document.querySelectorAll(s);
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const bar = document.getElementById('progress');
+  const sections = all('section[id]');
+  const onScroll = () => {
+    bar.style.transform = `scaleX(${scrollY / (document.documentElement.scrollHeight - innerHeight || 1)})`;
+    let id = '';
+    sections.forEach(s => { if (s.getBoundingClientRect().top < 140) id = s.id; });
+    all('.nav-links a').forEach(a => a.classList.toggle('on', a.hash === '#' + id));
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  if (calm) return;
+
+  const count = el => {
+    const [, num, suffix] = el.textContent.trim().match(/^(\d+)(.*)$/) || [];
+    if (!num) return;
+    const start = performance.now();
+    const step = now => {
+      const p = Math.max(0, Math.min((now - start) / 1400, 1));
+      el.textContent = String(Math.round(num * p)).padStart(num.length, '0') + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+
+  const io = new IntersectionObserver(entries => entries.filter(e => e.isIntersecting).forEach((e, i) => {
+    const el = e.target;
+    el.style.animationDelay = i * 90 + 'ms';
+    el.classList.add('in');
+    el.addEventListener('animationend', ev => {
+      if (ev.target === el) { el.classList.remove('rv', 'in'); el.style.animationDelay = ''; }
+    });
+    el.querySelectorAll('.stat-number').forEach(count);
+    io.unobserve(el);
+  }), { threshold: .1 });
+  all('.section-title,.about-text,.stat-card,.skill-card,.project-card,.td-card,.cat-head,.timeline-item,.contact-card-wrapper')
+    .forEach(el => { el.classList.add('rv'); io.observe(el); });
+
+  all('.project-card,.td-card').forEach(c => {
+    c.addEventListener('pointermove', e => {
+      const r = c.getBoundingClientRect();
+      c.style.setProperty('--ry', ((e.clientX - r.left) / r.width - .5) * 8 + 'deg');
+      c.style.setProperty('--rx', (.5 - (e.clientY - r.top) / r.height) * 8 + 'deg');
+    });
+    c.addEventListener('pointerleave', () => c.removeAttribute('style'));
+  });
+
+  const sub = document.querySelector('.hero-subtitle');
+  const words = [sub.textContent.trim(), 'Développeuse React', 'Passionnée par le design UI/UX'];
+  let w = 0, n = words[0].length, dir = -1;
+  const type = () => {
+    n += dir;
+    sub.textContent = words[w].slice(0, n);
+    let wait = dir > 0 ? 70 : 35;
+    if (dir > 0 && n === words[w].length) { dir = -1; wait = 2000; }
+    else if (n === 0) { dir = 1; w = (w + 1) % words.length; }
+    setTimeout(type, wait);
+  };
+  setTimeout(type, 2500);
+})();
+</script>
 </body>
 </html>
