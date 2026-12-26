@@ -326,7 +326,7 @@ h1,h2,h3,h4,.logo,.stat-number,.about-text,.about-text p,.about-text strong{font
 .about-text{font-size:1.08rem}
 
 /* Fond animé */
-#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.28}
 .section-alt{background:#ffffffc7}
 
 /* Survol */
