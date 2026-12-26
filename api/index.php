@@ -212,7 +212,7 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
@@ -220,7 +220,7 @@ $totalDocs = array_sum(array_map(fn($c) => count($c['items']), $categories));
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Plus Jakarta Sans',sans-serif}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
-h1,h2,h3,h4,.logo,.stat-number{font-family:'Fraunces',serif;font-weight:600;line-height:1.15}
+h1,h2,h3,h4,.logo,.stat-number{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;line-height:1.15}
 #progress{position:fixed;top:0;left:0;width:100%;height:4px;background:#b3a6e6;transform-origin:0 0;transform:scaleX(0);z-index:2000}
 .container{max-width:1080px;margin:auto;padding:0 1.5rem}
 .section{padding:5rem 0}
@@ -258,7 +258,7 @@ h1,h2,h3,h4,.logo,.stat-number{font-family:'Fraunces',serif;font-weight:600;line
 .social-btn{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:var(--sky);color:var(--ink);text-decoration:none;transition:.3s}
 .social-btn:hover{background:var(--blush);transform:rotate(12deg)}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
-.about-text{font-family:'Fraunces',serif;font-size:1.3rem}.about-text p{margin-bottom:1rem}.about-text p,.about-text strong{font-family:'Fraunces',serif}
+.about-text{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.3rem}.about-text p{margin-bottom:1rem}.about-text p,.about-text strong{font-family:'Plus Jakarta Sans',sans-serif}
 .stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .stat-card{padding:1.6rem;border-radius:36px;background:var(--blush)}
 .stat-card:nth-child(2){background:var(--sage)}.stat-card:nth-child(3){background:var(--sky)}.stat-card:nth-child(4){background:var(--lav)}
@@ -319,15 +319,67 @@ footer{text-align:center;padding:2.5rem;color:var(--muted)}
 .nav-links.active{display:flex}}
 @media(max-width:560px){.td-card{grid-template-columns:minmax(0,1fr)}.contact-card-wrapper{padding:1.4rem}.section-alt{margin:0;border-radius:32px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1}}
+
+/* Police simple */
+h1,h2,h3,h4,.logo,.stat-number,.about-text,.about-text p,.about-text strong{font-family:'Plus Jakarta Sans',sans-serif;font-style:normal}
+.section-title h2{font-style:normal;font-weight:800}
+.about-text{font-size:1.08rem}
+
+/* Fond animé */
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.section-alt{background:#ffffffc7}
+
+/* Survol */
+.btn{position:relative;overflow:hidden}
+.btn::after{content:'';position:absolute;top:0;bottom:0;width:40%;left:-60%;transform:skewX(-20deg);background:#ffffff80;transition:left .5s}
+.btn:hover::after{left:130%}
+.project-card,.td-card,.stat-card,.skill-card{transition:transform .35s,box-shadow .35s,background .35s}
+.project-card:hover,.td-card:hover{transform:translateY(-10px) scale(1.02);box-shadow:0 22px 45px -15px #8b78d599;border-color:var(--accent)}
+.stat-card:hover{transform:rotate(-3deg) scale(1.07)}
+.skill-card:hover{transform:translateY(-12px) scale(1.05)}
+.skill-card:hover .skill-icon{animation:spin .7s}
+.td-card:hover .card-banner,.project-card:hover .card-banner i{animation:wiggle .7s}
+.project-img{transition:transform .5s}.project-card:hover .project-img{transform:scale(1.05)}
+.hero-image-card{transition:transform .5s}.hero-image-card:hover{transform:scale(1.04) rotate(2deg)}
+.tag{transition:.25s}.tag:hover{background:var(--blush);transform:translateY(-3px)}
+@keyframes spin{to{transform:rotateY(360deg)}}
+@keyframes wiggle{25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+
+/* Parcours : design d'origine */
+.timeline{display:block;position:relative;max-width:800px;margin:auto}
+.timeline::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--line)}
+.timeline-item{position:relative;width:50%;margin-bottom:2.5rem;padding-right:2.5rem}
+.timeline-item:nth-child(even){margin-left:50%;padding:0 0 0 2.5rem}
+.timeline-item .timeline-content,.timeline-item:nth-child(n) .timeline-content{height:auto;text-align:left;padding:1.5rem;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.timeline-dot{display:block;position:absolute;right:-7px;top:0;width:16px;height:16px;border-radius:50%;background:var(--accent);border:4px solid #fff}
+.timeline-item:nth-child(even) .timeline-dot{right:auto;left:-7px}
+@media(max-width:992px){.timeline::before{left:20px}.timeline-item,.timeline-item:nth-child(even){width:100%;margin-left:0;padding:0 0 0 3rem}.timeline-dot,.timeline-item:nth-child(even) .timeline-dot{left:13px;right:auto}}
+
+/* Mode sombre */
+#theme{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--lav);cursor:pointer;font-size:1.1rem;margin-left:auto;margin-right:.6rem;transition:transform .4s}
+#theme:hover{transform:rotate(30deg) scale(1.1)}
+:root.dark{--bg:#17152280;--ink:#eeeaff;--muted:#b3adca;--lav:#3b3461;--blush:#53303f;--sage:#27473b;--sky:#27405a;--accent:#b8a9ff;--line:#3a3654;color-scheme:dark}
+:root.dark{background:#171522}
+.dark body{background:transparent}
+.dark .navbar{background:#171522e8}
+.dark .section-alt{background:#211e31d9}
+.dark :is(.project-card,.td-card,.btn-secondary,.filter-btn:not(.active),.form-control,.skill-icon,.contact-icon,.timeline-content,.nav-links.active){background:#2a2640!important;color:var(--ink)}
+.dark .skill-card{background:#1b1929}
+.dark .skill-card:hover{background:var(--lav)}
+.dark .btn-primary{background:#b8a9ff;color:#171522}
+.dark .hero-image-card,.dark .timeline-dot{border-color:#2a2640}
+@media(prefers-reduced-motion:reduce){#bg{display:block}}
 </style>
 </head>
 <body>
+<canvas id="bg" aria-hidden="true"></canvas>
 <div id="progress"></div>
 
 <nav class="navbar">
     <div class="container nav-container">
         <a href="#" class="logo"><i class="fa-solid fa-code"></i> Mariam<span>.dev</span></a>
-        <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+        <button id="theme" type="button">🌙</button>
+<button class="mobile-toggle" id="mobileMenuBtn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
         <ul class="nav-links" id="navLinks">
             <li><a href="#about">À propos</a></li>
             <li><a href="#skills">Compétences</a></li>
@@ -714,6 +766,62 @@ filterButtons.forEach(btn => {
     setTimeout(type, wait);
   };
   setTimeout(type, 2500);
+})();
+</script>
+<script>
+(() => {
+  const root = document.documentElement, btn = document.getElementById('theme');
+  const apply = dark => {
+    root.classList.toggle('dark', dark);
+    btn.textContent = dark ? '☀️' : '🌙';
+    btn.setAttribute('aria-label', dark ? 'Activer le mode clair' : 'Activer le mode sombre');
+  };
+  let saved;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  apply(saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+  btn.onclick = () => {
+    const dark = !root.classList.contains('dark');
+    apply(dark);
+    try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+  };
+
+  // Bulles et lignes animées en arrière-plan
+  const c = document.getElementById('bg'), x = c.getContext('2d');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const mouse = { x: -999, y: -999 };
+  let dots = [];
+  const resize = () => {
+    c.width = innerWidth; c.height = innerHeight;
+    dots = Array.from({ length: Math.min(70, innerWidth / 18 | 0) }, (_, i) => ({
+      x: Math.random() * c.width, y: Math.random() * c.height,
+      vx: Math.random() - .5, vy: Math.random() - .5,
+      r: i % 9 ? 3 + Math.random() * 4 : 25 + Math.random() * 30,
+      h: [255, 340, 150, 205][i % 4]
+    }));
+    if (calm) draw();
+  };
+  const draw = () => {
+    x.clearRect(0, 0, c.width, c.height);
+    dots.forEach((d, i) => {
+      if (!calm) { d.x += d.vx; d.y += d.vy; }
+      if (d.x < 0 || d.x > c.width) d.vx *= -1;
+      if (d.y < 0 || d.y > c.height) d.vy *= -1;
+      x.fillStyle = `hsla(${d.h},75%,68%,${d.r > 20 ? .22 : .6})`;
+      x.beginPath(); x.arc(d.x, d.y, d.r, 0, 7); x.fill();
+      for (const o of [...dots.slice(i + 1), mouse]) {
+        const dist = Math.hypot(d.x - o.x, d.y - o.y);
+        if (dist < 130) {
+          x.strokeStyle = `hsla(255,60%,68%,${.45 * (1 - dist / 130)})`;
+          x.beginPath(); x.moveTo(d.x, d.y); x.lineTo(o.x, o.y); x.stroke();
+        }
+      }
+    });
+    if (!calm) requestAnimationFrame(draw);
+  };
+  addEventListener('pointermove', e => { mouse.x = e.clientX; mouse.y = e.clientY; });
+  addEventListener('resize', resize);
+  resize();
+  if (!calm) draw();
 })();
 </script>
 </body>
