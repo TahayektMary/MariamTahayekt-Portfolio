@@ -369,6 +369,7 @@ h1,h2,h3,h4,.logo,.stat-number,.about-text,.about-text p,.about-text strong{font
 .dark .btn-primary{background:#b8a9ff;color:#171522}
 .dark .hero-image-card,.dark .timeline-dot{border-color:#2a2640}
 @media(prefers-reduced-motion:reduce){#bg{display:block}}
+#lang{height:40px;min-width:44px;border-radius:99px;border:1px solid var(--line);background:var(--sky);color:var(--ink);font-weight:700;cursor:pointer;margin-right:.6rem}
 </style>
 </head>
 <body>
@@ -378,7 +379,8 @@ h1,h2,h3,h4,.logo,.stat-number,.about-text,.about-text p,.about-text strong{font
 <nav class="navbar">
     <div class="container nav-container">
         <a href="#" class="logo"><i class="fa-solid fa-code"></i> Mariam<span>.dev</span></a>
-        <button id="theme" type="button">🌙</button>
+        <button id="lang" type="button">FR</button>
+<button id="theme" type="button">🌙</button>
 <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
         <ul class="nav-links" id="navLinks">
             <li><a href="#about">À propos</a></li>
@@ -691,23 +693,23 @@ h1,h2,h3,h4,.logo,.stat-number,.about-text,.about-text p,.about-text strong{font
   $('talkClose').onclick = () => box.close();
   box.addEventListener('click', e => { if (e.target === box) box.close(); });
   $('talkCopy').onclick = async () => {
-    try { await navigator.clipboard.writeText(mail); status.textContent = 'Email copié ✅'; } catch (e) {}
+    try { await navigator.clipboard.writeText(mail); status.textContent = tr('Email copié ✅'); } catch (e) {}
   };
   form.onsubmit = async e => {
     e.preventDefault();
     const send = form.querySelector('.talk-send');
     send.disabled = true;
-    status.textContent = 'Envoi en cours...';
+    status.textContent = tr('Envoi en cours...');
     try {
       const res = await fetch('https://formsubmit.co/ajax/' + mail, {
         method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form)
       });
       const data = await res.json();
       if (!res.ok || String(data.success) !== 'true') throw new Error();
-      status.textContent = 'Message envoyé ✅';
+      status.textContent = tr('Message envoyé ✅');
       form.reset();
     } catch (err) {
-      status.textContent = 'Envoi impossible. Écrivez-moi à ' + mail;
+      status.textContent = tr('Envoi impossible. Écrivez-moi à') + ' ' + mail;
     }
     send.disabled = false;
   };
@@ -719,6 +721,36 @@ h1,h2,h3,h4,.logo,.stat-number,.about-text,.about-text p,.about-text strong{font
         <p>© 2026 Mariam Tahayekt — Tous droits réservés.</p>
     </div>
 </footer>
+<script>
+// Langue : anglais par défaut, français au choix
+(() => {
+  const D = {"Base de données": "Databases", "Conception de bases, SQL, procédures et fonctions MySQL": "Database design, SQL, MySQL procedures and functions", "TD 2 — Algorithmique & SQL": "Tutorial 2 — Algorithms & SQL", "Document PDF / TD": "PDF document / Tutorial", "Exercices pratiques sur la conception de bases de données et les requêtes SQL.": "Hands-on exercises on database design and SQL queries.", "Atelier 1 — Gestion de données": "Workshop 1 — Data management", "Document PDF / Atelier": "PDF document / Workshop", "Rapport de l’atelier consacré à la gestion de données : conception de la base et requêtes SQL.": "Data management workshop report: database design and SQL queries.", "Atelier 2 — Procédures & Fonctions MySQL": "Workshop 2 — MySQL Procedures & Functions", "Rapport sur la création et l’utilisation des procédures stockées et des fonctions en MySQL.": "Report on creating and using stored procedures and functions in MySQL.", "Procédures": "Procedures", "Atelier 3 — TechLearn": "Workshop 3 — TechLearn", "Rapport de l’atelier TechLearn : conception et réalisation de la base de données de la plateforme.": "TechLearn workshop report: designing and building the platform database.", "Atelier 4 — Cours MySQL": "Workshop 4 — MySQL course", "Rapport de l’atelier consacré aux cours et aux manipulations pratiques de MySQL.": "Workshop report on MySQL lessons and practice.", "Atelier 5 — Dossiers Fonciers": "Workshop 5 — Land records", "Rapport complet sur la gestion des dossiers fonciers et les opérations réalisées dans la base de données.": "Full report on land records management and database operations.", "Dossiers fonciers": "Land records", "Atelier 6 — Triggers MySQL": "Workshop 6 — MySQL Triggers", "Rapport pratique sur la création, la gestion et le test des déclencheurs (triggers) en MySQL.": "Practical report on creating, managing and testing MySQL triggers.", "Examen de fin de formation — Gestion des données (SQL)": "Final exam — Data management (SQL)", "Document PDF / Examen corrigé": "PDF document / Solved exam", "Correction de l’examen de fin de formation : conception de la base, requêtes SQL et justification des solutions.": "Final exam solution: database design, SQL queries and justification.", "Bases de données orientées documents avec MongoDB": "Document-oriented databases with MongoDB", "Atelier 1 — MongoDB": "Workshop 1 — MongoDB", "Rapport de l’atelier d’initiation à MongoDB : collections, documents et opérations CRUD.": "Introduction to MongoDB: collections, documents and CRUD operations.", "Atelier 2 — MongoDB": "Workshop 2 — MongoDB", "Rapport de l’atelier consacré aux requêtes avancées MongoDB : filtres, agrégations et manipulation des données.": "Advanced MongoDB queries: filters, aggregations and data handling.", "Agrégation": "Aggregation", "Atelier 3 — MongoDB": "Workshop 3 — MongoDB", "Rapport de l’atelier consacré à la manipulation des tableaux MongoDB : recherche, mise à jour, suppression et upsert.": "Working with MongoDB arrays: search, update, delete and upsert.", "Atelier 4 — MongoDB": "Workshop 4 — MongoDB", "Travaux pratiques consacrés à MongoDB.": "MongoDB practical work.", "Atelier 5 — MongoDB": "Workshop 5 — MongoDB", "Atelier 7 — EFF NoSQL": "Workshop 7 — NoSQL final assessment", "Évaluation de fin de formation portant sur les bases de données NoSQL.": "End-of-training assessment on NoSQL databases.", "Évaluation": "Assessment", "Gestion de projet": "Project management", "Planification, méthode PERT, Agile et Scrum": "Planning, PERT, Agile and Scrum", "Atelier-1 — Gestion de projet": "Workshop 1 — Project management", "Atelier pratique consacré à la gestion de projet, à la planification et à la réalisation des exercices.": "Practical workshop on project management and planning.", "Atelier-2 — Gestion de projet Agile": "Workshop 2 — Agile project management", "Agile et Scrum appliqués au projet Quick Annonce : questions de cours, User Stories, Product Backlog et Sprint.": "Agile and Scrum applied to Quick Annonce: course questions, user stories, product backlog and sprint.", "Gestion de versions et travail collaboratif": "Version control and teamwork", "Atelier-3 — Les bases de Git": "Workshop 3 — Git basics", "Création d’un dépôt, staging, commits, historique et gestion de plusieurs fichiers avec Git.": "Repositories, staging, commits, history and multiple files with Git.", "Ateliers JavaScript hébergés sur Vercel": "JavaScript workshops hosted on Vercel", "Atelier 1 — JavaScript": "Workshop 1 — JavaScript", "Application Web / Atelier": "Web app / Workshop", "Atelier pratique JavaScript, hébergé sur Vercel.": "JavaScript practical workshop, hosted on Vercel.", "Atelier 2 — JavaScript": "Workshop 2 — JavaScript", "Atelier 3 — JavaScript": "Workshop 3 — JavaScript", "Ateliers React publiés avec GitLab Pages": "React workshops published with GitLab Pages", "Atelier 1 — React": "Workshop 1 — React", "Premier atelier pratique React, publié en ligne.": "First React practical workshop, published online.", "Atelier 2 — React": "Workshop 2 — React", "Deuxième atelier pratique React, publié en ligne.": "Second React practical workshop, published online.", "Atelier 3 — React": "Workshop 3 — React", "Troisième atelier pratique React, publié en ligne.": "Third React practical workshop, published online.", "Atelier 4 — React": "Workshop 4 — React", "Préférences utilisateur : radio buttons, liste de villes dynamique, checkboxes avec useRef et récapitulatif.": "User preferences: radio buttons, dynamic city list, useRef checkboxes and summary.", "Maquettes, interfaces et expérience utilisateur": "Mockups, interfaces and user experience", "Travail Pratique / Figma": "Practical work / Figma", "Conception d’une interface utilisateur moderne avec Figma : maquettes, mise en page et expérience utilisateur.": "Modern UI design with Figma: mockups, layout and user experience.", "Maquette QuickAnnonces — UI/UX Design": "QuickAnnonces mockup — UI/UX Design", "Document PDF / Maquette": "PDF document / Mockup", "Maquettes de l’application QuickAnnonces : conception des interfaces, parcours utilisateur et expérience utilisateur.": "QuickAnnonces app mockups: interfaces, user journeys and user experience.", "Programmation avancée": "Advanced programming", "Programmation, logique avancée et développement logiciel": "Programming, advanced logic and software development", "Atelier 7 — Programmation avancée": "Workshop 7 — Advanced programming", "Rapport de l’atelier consacré aux notions et aux exercices de programmation avancée.": "Report on advanced programming concepts and exercises.", "Développement": "Development", "Atelier 6 — BackOffice": "Workshop 6 — BackOffice", "Travaux pratiques consacrés à la réalisation et à la gestion d’un espace BackOffice.": "Practical work on building and managing a back office.", "Présentations": "Presentations", "Ateliers de conception et de réalisation présentés en classe": "Design and build workshops presented in class", "Atelier-6 — Gestion des Stagiaires": "Workshop 6 — Trainee management", "Présentation de l’atelier consacré à la gestion des stagiaires : conception et réalisation.": "Presentation of the trainee management workshop: design and build.", "Gestion des stagiaires": "Trainee management", "Présentation": "Presentation", "Plateforme web dynamique de publication et de recherche de petites annonces en ligne.": "Dynamic web platform to post and search online classified ads.", "Portfolio Personnel": "Personal Portfolio", "Site vitrine professionnel moderne, performant et responsive.": "Modern, fast and responsive professional showcase site.", "Gestionnaire de Tâches": "Task Manager", "Application web interactive permettant la gestion de projets et la planification des tâches.": "Interactive web app to manage projects and plan tasks.", "Atelier UML — Agence Immobilière": "UML workshop — Real estate agency", "Conception et modélisation UML complète pour une application web de gestion immobilière.": "Complete UML design for a real estate management web app.", "Conception Web": "Web design", "Mini-Projet Application Web": "Web app mini project", "Application Web": "Web application", "Rapport technique et cahier des charges d’une application web dynamique.": "Technical report and specifications for a dynamic web app.", "Atelier-1 — Gestion de projet (source)": "Workshop 1 — Project management (source)", "Atelier / Gestion de projet": "Workshop / Project management", "Version PHP de l’atelier consacré à la gestion de projet, à la planification et aux exercices.": "PHP version of the project management and planning workshop.", "Télécharger": "Download", "Fermer": "Close", "Votre nom": "Your name", "vous@exemple.com": "you@example.com", "Parlez-moi de votre projet...": "Tell me about your project...", "Mariam Tahayekt — Développeuse Web & Digital": "Mariam Tahayekt — Web & Digital Developer", "À propos": "About", "Compétences": "Skills", "Projets": "Projects", "Mini-Projets": "Mini Projects", "Parcours": "Journey", "Disponible pour stage / projets": "Available for internships / projects", "Étudiante en Développement Digital": "Digital Development Student", "Passionnée par le développement web moderne, la création d’interfaces intuitives et la résolution de problèmes complexes à travers un code propre et efficace.": "Passionate about modern web development, intuitive interfaces and solving complex problems with clean, efficient code.", "Voir mes projets": "View my projects", "Télécharger mon CV": "Download my CV", "À Propos de moi": "About Me", "Découvrez mon profil, mon parcours et ma passion pour le web": "My profile, my journey and my passion for the web", "Actuellement étudiante en": "Currently studying", "Développement Digital": "Digital Development", ", je me spécialise dans le développement d'applications web modernes et réactives.": ", I specialise in building modern, responsive web applications.", "Curieuse et rigoureuse, j'accorde une grande importance à la qualité du code, à l'architecture logicielle et aux meilleures pratiques du secteur.": "Curious and thorough, I care about code quality, software architecture and industry best practices.", "Projets Réalisés": "Completed Projects", "Technologies Maîtrisées": "Technologies", "TD & Travaux Pratiques": "Tutorials & Practical Work", "Engagement & Passion": "Commitment & Passion", "Compétences Techniques": "Technical Skills", "Les technologies et outils que j'utilise au quotidien": "The technologies and tools I use every day", "Une sélection de mes travaux récents": "A selection of my recent work", "Voir le projet": "View project", "Voir sur GitHub": "View on GitHub", "Mini-projets & Documentations": "Mini Projects & Documentation", "Documents techniques, analyses UML et rapports": "Technical documents, UML analyses and reports", "En cours de rédaction": "Being written", "Mes TD & Travaux Pratiques": "My Tutorials & Practical Work", "Consultez et téléchargez mes travaux académiques, classés par domaine": "Browse and download my coursework, sorted by field", "Tous": "All", "Parcours & Formation": "Education & Journey", "Mon cheminement académique et mes étapes d'apprentissage": "My academic path and learning milestones", "2024 — Présent": "2024 — Present", "Formation en Développement Digital": "Digital Development Training", "Spécialisation Développement Web & Mobile": "Web & Mobile Development track", "Certificat en Développement Digital": "Digital Development Certificate", "Centre Digital Solicode — Tanger": "Solicode Digital Centre — Tangier", "Baccalauréat Scientifique": "Scientific Baccalaureate", "Option Sciences Physiques — Mention Bien": "Physical Sciences — with honours", "Un projet, un stage ou une question ? Écrivez-moi.": "A project, an internship or a question? Write to me.", "EMAIL · cliquer pour copier": "EMAIL · click to copy", "Disponible pour de nouvelles opportunités": "Available for new opportunities", "NOM": "NAME", "SUJET": "SUBJECT", "Choisir un sujet": "Choose a subject", "Stage": "Internship", "Projet": "Project", "Autre": "Other", "Envoyer le message": "Send message", "© 2026 Mariam Tahayekt — Tous droits réservés.": "© 2026 Mariam Tahayekt — All rights reserved.", "Email copié ✅": "Email copied ✅", "Envoi en cours...": "Sending...", "Message envoyé ✅": "Message sent ✅", "Envoi impossible. Écrivez-moi à": "Could not send. Write to me at", "Développeuse React": "React Developer", "Passionnée par le design UI/UX": "Passionate about UI/UX design", "Voir moins ▲": "Show less ▲", "Voir plus": "Show more"};
+  let lang = 'en';
+  try { lang = localStorage.getItem('lang') || 'en'; } catch (e) {}
+  const norm = t => t.replace(/\s+/g, ' ').trim();
+  window.tr = t => lang === 'en' && Object.hasOwn(D, norm(t)) ? D[norm(t)] : t;
+  document.documentElement.lang = lang;
+  if (lang === 'en') {
+    const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let n;
+    while ((n = walk.nextNode())) {
+      if (n.parentElement.closest('script,style')) continue;
+      const k = norm(n.nodeValue);
+      if (Object.hasOwn(D, k)) n.nodeValue = n.nodeValue.match(/^\s*/)[0] + D[k] + n.nodeValue.match(/\s*$/)[0];
+    }
+    document.querySelectorAll('[placeholder],[aria-label]').forEach(el => ['placeholder', 'aria-label'].forEach(a => {
+      if (el.hasAttribute(a)) el.setAttribute(a, tr(el.getAttribute(a)));
+    }));
+    document.title = tr(document.title);
+  }
+  const b = document.getElementById('lang');
+  b.textContent = lang === 'en' ? 'FR' : 'EN';
+  b.onclick = () => {
+    try { localStorage.setItem('lang', lang === 'en' ? 'fr' : 'en'); } catch (e) {}
+    location.reload();
+  };
+})();
+</script>
 
 <script>
 const mobileMenuBtn = document.getElementById('mobileMenuBtn');
@@ -807,7 +839,7 @@ filterButtons.forEach(btn => {
   });
 
   const sub = document.querySelector('.hero-subtitle');
-  const words = [sub.textContent.trim(), 'Développeuse React', 'Passionnée par le design UI/UX'];
+  const words = [sub.textContent.trim(), tr('Développeuse React'), tr('Passionnée par le design UI/UX')];
   let w = 0, n = words[0].length, dir = -1;
   const type = () => {
     n += dir;
@@ -891,7 +923,7 @@ document.querySelectorAll('.td-grid').forEach(grid => {
   let open = false;
   const show = () => {
     extra.forEach(card => card.hidden = !open);
-    btn.textContent = open ? 'Voir moins ▲' : `Voir plus (${extra.length}) ▼`;
+    btn.textContent = open ? tr('Voir moins ▲') : `${tr('Voir plus')} (${extra.length}) ▼`;
   };
   btn.onclick = () => { open = !open; show(); };
   grid.after(btn);
