@@ -824,5 +824,27 @@ filterButtons.forEach(btn => {
   if (!calm) draw();
 })();
 </script>
+<!-- Voir plus : 2 ateliers par module -->
+<style>
+.td-card[hidden]{display:none!important}
+.more-btn{display:block;margin:1rem auto 0}
+</style>
+<script>
+document.querySelectorAll('.td-grid').forEach(grid => {
+  const extra = [...grid.querySelectorAll('.td-card')].slice(2);
+  if (!extra.length) return;
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'btn btn-secondary btn-sm more-btn';
+  let open = false;
+  const show = () => {
+    extra.forEach(card => card.hidden = !open);
+    btn.textContent = open ? 'Voir moins ▲' : `Voir plus (${extra.length}) ▼`;
+  };
+  btn.onclick = () => { open = !open; show(); };
+  grid.after(btn);
+  show();
+});
+</script>
 </body>
 </html>
