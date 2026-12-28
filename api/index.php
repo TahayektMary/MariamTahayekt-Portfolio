@@ -411,7 +411,7 @@ h1,h2,h3,h4,.logo,.stat-number,.about-text,.about-text p,.about-text strong{font
             <div class="social-links">
                 <a href="https://github.com/mariamtahayekt" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                 <a href="https://linkedin.com/in/mariamtahayekt" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="mailto:contact@mariamtahayekt.dev" class="social-btn" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+                <a href="mailto:tahayektmariam@gmail.com" class="social-btn" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
             </div>
         </div>
         <div class="hero-image-wrapper">
@@ -615,52 +615,104 @@ h1,h2,h3,h4,.logo,.stat-number,.about-text,.about-text p,.about-text strong{font
 </section>
 
 <section id="contact" class="section">
-    <div class="container">
-        <div class="section-title">
-            <h2>Me Contacter</h2>
-            <p>Un projet, une question ou une opportunité ? N'hésitez pas à me laisser un message.</p>
-        </div>
-        <div class="contact-card-wrapper">
-            <div>
-                <h3 style="font-size:1.5rem;font-weight:700;">Restons en contact</h3>
-                <p style="color:var(--text-muted);margin-top:.5rem;">
-                    Je suis disponible pour toute opportunité de stage ou de collaboration académique.
-                </p>
-                <div class="contact-info-list">
-                    <div class="contact-info-item">
-                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
-                        <div><div class="contact-label">Email</div><div class="contact-value">contact@mariamtahayekt.dev</div></div>
-                    </div>
-                    <div class="contact-info-item">
-                        <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
-                        <div><div class="contact-label">GitHub</div><div class="contact-value">github.com/mariamtahayekt</div></div>
-                    </div>
-                    <div class="contact-info-item">
-                        <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
-                        <div><div class="contact-label">LinkedIn</div><div class="contact-value">linkedin.com/in/mariamtahayekt</div></div>
-                    </div>
-                </div>
-            </div>
-            <form onsubmit="event.preventDefault(); alert('Message envoyé avec succès!');">
-                <div class="form-group">
-                    <label class="form-label">Nom complet</label>
-                    <input type="text" class="form-control" placeholder="Votre nom" required>
-                </div>
-                <div class="form-group">
-                    <label class="form-label">Adresse email</label>
-                    <input type="email" class="form-control" placeholder="votre@email.com" required>
-                </div>
-                <div class="form-group">
-                    <label class="form-label">Message</label>
-                    <textarea class="form-control" placeholder="Votre message..." required></textarea>
-                </div>
-                <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
-                    <i class="fa-solid fa-paper-plane"></i> Envoyer
-                </button>
-            </form>
-        </div>
+    <div class="container cta">
+        <h2>Have a project in mind?</h2>
+        <button type="button" class="cta-btn" id="talkOpen">Let's Talk →</button>
     </div>
 </section>
+
+<dialog id="talk" aria-labelledby="talkTitle">
+    <div class="talk-top">
+        <button type="button" class="talk-x" id="talkClose" aria-label="Fermer">✕</button>
+        <h3 id="talkTitle">Let's Connect</h3>
+        <p>Un projet, un stage ou une question ? Écrivez-moi.</p>
+        <button type="button" class="talk-box talk-mail" id="talkCopy">
+            <small><i class="fa-solid fa-envelope"></i> EMAIL · cliquer pour copier</small>
+            <span>tahayektmariam@gmail.com</span>
+        </button>
+        <div class="talk-two">
+            <a class="talk-box" href="https://linkedin.com/in/mariamtahayekt" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i>LinkedIn</a>
+            <a class="talk-box" href="https://github.com/TahayektMary" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>GitHub</a>
+        </div>
+        <p class="talk-dot">Disponible pour de nouvelles opportunités</p>
+    </div>
+    <form id="talkForm">
+        <div class="talk-two">
+            <label>NOM<input name="name" placeholder="Votre nom" required></label>
+            <label>EMAIL<input type="email" name="email" placeholder="vous@exemple.com" required></label>
+        </div>
+        <label>SUJET
+            <select name="_subject" required>
+                <option value="">Choisir un sujet</option>
+                <option>Stage</option><option>Projet</option><option>Collaboration</option><option>Autre</option>
+            </select>
+        </label>
+        <label>MESSAGE<textarea name="message" rows="4" placeholder="Parlez-moi de votre projet..." required></textarea></label>
+        <button type="submit" class="talk-send"><i class="fa-solid fa-paper-plane"></i> Envoyer le message</button>
+        <p id="talkStatus" role="status"></p>
+    </form>
+</dialog>
+
+<style>
+.cta{text-align:center}
+.cta h2{font-size:clamp(2rem,6vw,3.4rem);margin-bottom:1.8rem}
+.cta-btn{font:700 1.05rem 'Plus Jakarta Sans',sans-serif;padding:1rem 2.4rem;border:0;border-radius:99px;color:#fff;background:linear-gradient(110deg,#5b6fd6,#8b5cc7);cursor:pointer;transition:.3s}
+.cta-btn:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 18px 35px -12px #7a5fc8}
+#talk{width:min(560px,94vw);max-height:92vh;margin:auto;padding:0;border:1px solid #ffffff22;border-radius:28px;background:#0e0e12;color:#eee;overflow:auto}
+#talk[open]{animation:talkIn .35s ease}
+#talk::backdrop{background:#000b;backdrop-filter:blur(6px)}
+@keyframes talkIn{from{opacity:0;transform:translateY(40px) scale(.96)}}
+.talk-top{position:relative;padding:2rem 1.6rem;background:linear-gradient(135deg,#1d2a52,#35204f)}
+.talk-top p{color:#bdb8cf;margin:.4rem 0 1.2rem}
+.talk-top h3{font-size:1.7rem}
+.talk-x{position:absolute;top:14px;right:14px;width:38px;height:38px;border:0;border-radius:50%;background:#0005;color:#fff;cursor:pointer}
+.talk-box{display:flex;flex-direction:column;align-items:center;gap:.4rem;padding:1rem;border:1px solid #ffffff22;border-radius:14px;background:#ffffff10;color:#eee;text-decoration:none;cursor:pointer;transition:.3s}
+.talk-box:hover{background:#ffffff22;transform:translateY(-3px)}
+.talk-mail{width:100%;align-items:flex-start;margin-bottom:1rem;text-align:left;overflow-wrap:anywhere}
+.talk-mail small{color:#9fc0ff;font-weight:700}
+.talk-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.talk-top .talk-dot{margin:1.2rem 0 0;font-size:.85rem}
+.talk-dot::before{content:'●';color:#22c55e;margin-right:.5rem}
+#talkForm{display:grid;gap:1rem;padding:1.6rem}
+#talkForm label{display:grid;gap:.4rem;font-size:.75rem;font-weight:700;color:#aaa}
+#talkForm :is(input,select,textarea){width:100%;padding:.85rem 1rem;border:1px solid #ffffff1f;border-radius:14px;background:#1b1b20;color:#eee;font-size:1rem}
+#talkForm :is(input,select,textarea):focus{outline:0;border-color:#5b8cff}
+.talk-send{padding:1rem;border:1px solid #ffffff33;border-radius:14px;background:#222228;color:#fff;font-weight:700;cursor:pointer}
+.talk-send:hover{background:#33333d}
+#talkStatus{text-align:center;font-size:.9rem}
+</style>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const box = $('talk'), form = $('talkForm'), status = $('talkStatus');
+  const mail = 'tahayektmariam@gmail.com';
+  $('talkOpen').onclick = () => box.showModal();
+  $('talkClose').onclick = () => box.close();
+  box.addEventListener('click', e => { if (e.target === box) box.close(); });
+  $('talkCopy').onclick = async () => {
+    try { await navigator.clipboard.writeText(mail); status.textContent = 'Email copié ✅'; } catch (e) {}
+  };
+  form.onsubmit = async e => {
+    e.preventDefault();
+    const send = form.querySelector('.talk-send');
+    send.disabled = true;
+    status.textContent = 'Envoi en cours...';
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/' + mail, {
+        method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form)
+      });
+      const data = await res.json();
+      if (!res.ok || String(data.success) !== 'true') throw new Error();
+      status.textContent = 'Message envoyé ✅';
+      form.reset();
+    } catch (err) {
+      status.textContent = 'Envoi impossible. Écrivez-moi à ' + mail;
+    }
+    send.disabled = false;
+  };
+})();
+</script>
 
 <footer>
     <div class="container">
