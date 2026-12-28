@@ -898,5 +898,9 @@ document.querySelectorAll('.td-grid').forEach(grid => {
   show();
 });
 </script>
+<style>
+#talk{scrollbar-width:none;-ms-overflow-style:none}
+#talk::-webkit-scrollbar{display:none}
+</style>
 </body>
 </html>
