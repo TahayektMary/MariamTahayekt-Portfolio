@@ -109,6 +109,12 @@ $categories = [
             ['Atelier 4 — React', 'Application Web / Atelier',
              'Préférences utilisateur : radio buttons, liste de villes dynamique, checkboxes avec useRef et récapitulatif.',
              'fa-brands fa-react', ['React', 'useState', 'useRef'], 'https://atelier4-fd74e8.gitlab.io/', 'https://gitlab.com/mariam-tahayekt/atelier4'],
+            ['Atelier 5 — React', 'Application Web / Atelier',
+             'WorldQuest : liste paginée des pays avec drapeaux, recherche et filtre par région (useEffect et Axios).',
+             'fa-brands fa-react', ['React', 'useEffect', 'Axios'], 'https://atelier5-b01dea.gitlab.io/', 'https://gitlab.com/mariam-tahayekt/atelier5'],
+            ['Atelier 6 — React', 'Application Web / Atelier',
+             'PlanifyToDo : gestion de tâches avec ajout, modification, suppression, recherche et filtre par statut.',
+             'fa-brands fa-react', ['React', 'useState', 'useRef'], 'https://planify-to-do-0ce05a.gitlab.io/', 'https://gitlab.com/mariam-tahayekt/planify-to-do'],
         ],
     ],
     [
